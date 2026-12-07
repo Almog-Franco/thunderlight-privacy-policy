@@ -1,18 +1,43 @@
 # Thunderlight Privacy Policy
 
-**Effective date: December 6, 2026**
+**Effective date: December 7, 2026**
 
 This privacy policy applies to the Thunderlight app for mobile devices ("the App"), made by AKNESHIOS ("we", "us"). The App is free to play and is paid for by advertising.
 
 ## In short
 
 - You don't need an account. We never ask for your name, email address or any other personal details.
-- Your game progress is saved only on your device. We don't run servers for the App, and your progress is never sent to us.
+- Your game progress is saved on your device. A copy is also kept on Google Firebase, so you can move your progress to a new phone with a recovery code.
+- The App uses Google Analytics for Firebase to learn how the game is played, for example how many players finish the tutorial. It is not used for advertising.
 - The App shows ads from Google AdMob and Unity Ads. These ad networks collect some data from your device, as described below.
+- You can delete your data at any time with **Delete my data** in the game.
 
 ## What the App stores on your device
 
-The App saves your game progress on your device: your charge, upgrades, the cities and districts you have lit, your tutorial progress and any active ad bonus. This data never leaves your device. Uninstalling the App or clearing its storage deletes it.
+The App saves your game progress on your device: your charge, upgrades, the cities and districts you have lit, your tutorial progress and any active ad bonus. Uninstalling the App or clearing its storage deletes this copy.
+
+## Cloud save and your recovery code
+
+When you play, the App signs in to Google Firebase with an anonymous ID: a random identifier that isn't linked to your name, email address or Google account. It keeps a copy of your game progress there, together with your recovery code and the time of the last save. The copy is stored on Google Firebase servers in the European Union.
+
+Your recovery code is shown under **Your progress** in the game. If you enter it in the App on another phone, your progress moves to that phone, and the old cloud copy is deleted.
+
+We keep the cloud copy until you delete it. **Delete my data** in the game deletes the cloud copy, your recovery code and your anonymous ID, as well as the progress on your device. You can also email us to ask for the deletion.
+
+## Analytics
+
+The App uses Google Analytics for Firebase to understand how the game is played, so we can improve it. It collects:
+
+- how you use the App: sessions, how long you play, and game events such as finishing the tutorial, lighting a district, travelling to a new city or watching a rewarded ad
+- an app instance ID, which Firebase creates for each installation of the App
+- device information, such as the model, operating system version, language and App version
+- an approximate location, at the level of country or city, estimated from your IP address
+
+We don't use analytics for advertising. The App does not give Google Analytics your advertising ID, and it tells Google not to use this data for ads or ad personalization. Google Analytics deletes the detailed event data automatically after its retention period (2 months by default). We only look at reports that combine many players.
+
+If you are in the European Economic Area, the United Kingdom or Switzerland, analytics runs only if you agreed, in Google's consent form, to the App storing and accessing information on your device. **Delete my data** also resets the App's analytics ID.
+
+[How Google uses data from apps that use its services](https://policies.google.com/technologies/partner-sites)
 
 ## Advertising
 
@@ -35,13 +60,13 @@ You can reset your advertising ID, or ask apps not to use it for personalized ad
 
 ## Your choices in the EEA, the UK and Switzerland
 
-If you are in the European Economic Area, the United Kingdom or Switzerland, the App shows Google's consent form before ads use your personal data. You can choose whether to allow personalized ads. You can change your choice at any time with **Privacy options** at the bottom of the game screen.
+If you are in the European Economic Area, the United Kingdom or Switzerland, the App shows Google's consent form before ads or analytics use your personal data. You can choose whether to allow personalized ads, and whether the App may store and access information on your device. You can change your choices at any time with **Privacy options** at the bottom of the game screen.
 
-We rely on your consent for advertising where the law requires it. You can withdraw it at any time, as described above. You have the right to access, correct or delete your personal data, to object to its processing, and to complain to your local data protection authority. We don't hold any personal data about you ourselves. For data the ad networks collected, use their privacy policies above, or contact us and we will help.
+We rely on your consent for advertising and analytics where the law requires it, and on our legitimate interest in providing the cloud save you use. You can withdraw your consent at any time, as described above. You have the right to access, correct or delete your personal data, to object to its processing, and to complain to your local data protection authority. **Delete my data** in the game deletes what we hold. For anything else, or for data the ad networks collected, contact us and we will help.
 
 ## Location
 
-The App does not use your device's location services. As noted above, ad networks may estimate an approximate location from your IP address.
+The App does not use your device's location services. As noted above, Google Analytics and the ad networks may estimate an approximate location from your IP address.
 
 ## Children
 
@@ -49,7 +74,7 @@ The App is not directed at children under 13, and we do not knowingly collect pe
 
 ## Sharing
 
-We do not sell your personal information, and we don't collect any ourselves. The only data that leaves your device is what the ad networks named above collect when they show ads.
+We do not sell your personal information. Google Firebase stores the cloud save and the analytics data for us as our service provider. Apart from that, the only data that leaves your device is what the ad networks named above collect when they show ads.
 
 ## Changes to this policy
 
