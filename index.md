@@ -22,7 +22,7 @@ When you play, the App signs in to Google Firebase with an anonymous ID: a rando
 
 Your recovery code is shown under **Your progress** in the game. If you enter it in the App on another phone, your progress moves to that phone, and the old cloud copy is deleted.
 
-We keep the cloud copy until you delete it. **Delete my data** in the game deletes the cloud copy, your recovery code and your anonymous ID, as well as the progress on your device. You can also email us to ask for the deletion.
+We keep the cloud copy until you delete it, as described in [Deleting your data](#deleting-your-data).
 
 ## Analytics
 
@@ -63,6 +63,19 @@ You can reset your advertising ID, or ask apps not to use it for personalized ad
 If you are in the European Economic Area, the United Kingdom or Switzerland, the App shows Google's consent form before ads or analytics use your personal data. You can choose whether to allow personalized ads, and whether the App may store and access information on your device. You can change your choices at any time with **Privacy options** at the bottom of the game screen.
 
 We rely on your consent for advertising and analytics where the law requires it, and on our legitimate interest in providing the cloud save you use. You can withdraw your consent at any time, as described above. You have the right to access, correct or delete your personal data, to object to its processing, and to complain to your local data protection authority. **Delete my data** in the game deletes what we hold. For anything else, or for data the ad networks collected, contact us and we will help.
+
+## Deleting your data
+
+To delete the data Thunderlight holds about you:
+
+1. Open Thunderlight and scroll to **Your progress** at the bottom of the screen.
+2. Tap **Delete my data**, then tap it again to confirm.
+
+This deletes the cloud copy of your progress, your recovery code and your anonymous ID straight away, as well as the progress on your device, and resets the App's analytics ID.
+
+If you no longer have the App, email us at **ofsiwabayek99@gmail.com** with the subject "Thunderlight: delete my data" and your recovery code, and we will delete your cloud copy, recovery code and anonymous ID within 30 days. We need the recovery code because the cloud copy isn't linked to your name or email address.
+
+What is kept: analytics events that were already sent stay in Google Analytics until its retention period ends (2 months by default), tied only to the old analytics ID. Data the ad networks collected is handled by them, as described in their privacy policies linked above.
 
 ## Location
 
